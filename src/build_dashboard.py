@@ -100,9 +100,18 @@ __PLOTLY__
   .findings ol { margin:8px 0 0; padding-left:18px; }
   .findings li { margin:0 0 8px; font-size:13.5px; line-height:1.45; }
   .findings .sub { font-size:12px; color:var(--ink2); margin:6px 0 0; }
+
+  .sig { max-width:1500px; min-width:1180px; margin:0 auto; padding:14px 14px 0; }
+  .sig .bar { display:flex; align-items:center; justify-content:space-between; background:var(--navy); color:#fff; padding:9px 16px; }
+  .sig .who { font-size:15px; } .sig .who b { font-weight:700; letter-spacing:.2px; } .sig .who span { opacity:.8; margin-left:8px; }
+  .sig .badge { font-size:12px; background:rgba(255,255,255,.14); padding:4px 10px; border-radius:12px; }
+  .sig .badge .live { display:inline-block; width:8px; height:8px; border-radius:50%; background:#4cd087; margin-right:6px; }
+  .foot { max-width:1500px; min-width:1180px; margin:0 auto; padding:0 14px 16px; font-size:11.5px; color:var(--navy); display:flex; justify-content:space-between; }
+  .foot a { color:var(--navy); }
 </style>
 </head>
 <body>
+<header class="sig"><div class="bar"><div class="who"><b>SDR Performance Dashboard</b><span>Antoine Nassaux · Business Analyst</span></div><div class="badge">Python rebuild of a Power BI report · synthetic data, 2025</div></div></header>
 <div class="canvas">
   <aside class="panel side">
     <h1 id="pageTitle">Campaign Overview</h1>
@@ -174,6 +183,8 @@ __PLOTLY__
     </section>
   </main>
 </div>
+<footer class="foot"><div>Synthetic data: 2,400 fictitious leads, 2025. Same measures and pages as the Power BI report, plus an Analysis page.</div><div><a href="https://github.com/Nassaux/SDR-KPI-Dashboard">Code on GitHub</a> · <a href="https://github.com/Nassaux">More projects</a> · <a href="https://www.linkedin.com/in/nassaux">LinkedIn</a></div></footer>
+
 
 <script>
 const RAW = __DATA__;
